@@ -1,0 +1,29 @@
+# Java / Maven / IDE
+target/
+*.class
+*.log
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# App data
+/.black_todo/
+
+
